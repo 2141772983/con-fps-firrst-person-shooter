@@ -1,0 +1,17 @@
+# Visual Studio temporary files & build output
+.vs/
+x64/
+Debug/
+Release/
+con fps .a7bd9600/
+*.obj
+*.pdb
+*.ilk
+*.tlog
+*.log
+*.user
+*.aps
+*.ncb
+*.opensdf
+*.sdf
+*.cache
